@@ -1,15 +1,17 @@
 <div align="center">
-  <img src="https://capsule-render.vercel.app/api?type=waving&color=0:060913,50:00f2fe,100:8b5cf6&height=180&section=header&text=Ramesh%20Jeenanth&fontSize=42&fontColor=ffffff&animation=fadeIn&fontAlignY=35&desc=CS%20with%20AI%20Undergraduate%20%7C%20Computer%20Vision%20%26%20IoT%20Builder&descAlignY=58&descSize=16" width="100%" />
 
-  <a href="https://git.io/typing-svg">
-    <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=20&pause=1000&color=00F2FE&center=true&vCenter=true&width=650&lines=BSc+(Hons)+Computer+Science+with+AI+%40+NIBM;Building+Biometric+Vision+%26+RAG+Systems;Developing+Autonomous+IoT+Robotics+in+C%2B%2B;Open+to+AI%2FML+%26+Software+Internships" alt="Typing SVG" />
-  </a>
+# Hi there, I'm Ramesh Jeenanth 👋
 
-  <p>
-    <a href="https://jeenanthr.github.io"><img src="https://img.shields.io/badge/Portfolio-Live_Site-00f2fe?style=for-the-badge&logo=google-chrome&logoColor=060913" /></a>
-    <a href="https://www.linkedin.com/in/rameshjeenanth"><img src="https://img.shields.io/badge/LinkedIn-Connect-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" /></a>
-    <a href="mailto:r.jeenanth@gmail.com"><img src="https://img.shields.io/badge/Email-r.jeenanth%40gmail.com-EA4335?style=for-the-badge&logo=gmail&logoColor=white" /></a>
-  </p>
+<a href="https://git.io/typing-svg">
+  <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=20&pause=1000&color=00F2FE&center=true&vCenter=true&width=650&lines=BSc+(Hons)+Computer+Science+with+AI+%40+NIBM;Building+Biometric+Vision+%26+RAG+Systems;Developing+Autonomous+IoT+Robotics+in+C%2B%2B;Open+to+AI%2FML+%26+Software+Internships" alt="Typing SVG" />
+</a>
+
+<p>
+  <a href="https://jeenanthr.github.io"><img src="https://img.shields.io/badge/Portfolio-Live_Site-00f2fe?style=for-the-badge&logo=google-chrome&logoColor=060913" /></a>
+  <a href="https://www.linkedin.com/in/rameshjeenanth"><img src="https://img.shields.io/badge/LinkedIn-Connect-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" /></a>
+  <a href="mailto:r.jeenanth@gmail.com"><img src="https://img.shields.io/badge/Email-r.jeenanth%40gmail.com-EA4335?style=for-the-badge&logo=gmail&logoColor=white" /></a>
+</p>
+
 </div>
 
 ---
