@@ -7,7 +7,7 @@
 </a>
 
 <p>
-  <a href="https://jeenanthr.github.io"><img src="https://img.shields.io/badge/Portfolio-Live_Site-00f2fe?style=for-the-badge&logo=google-chrome&logoColor=060913" /></a>
+  <a href="https://jeenanthr.github.io/github.io/"><img src="https://img.shields.io/badge/Portfolio-Live_Site-00f2fe?style=for-the-badge&logo=google-chrome&logoColor=060913" /></a>
   <a href="https://www.linkedin.com/in/rameshjeenanth"><img src="https://img.shields.io/badge/LinkedIn-Connect-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" /></a>
   <a href="mailto:r.jeenanth@gmail.com"><img src="https://img.shields.io/badge/Email-r.jeenanth%40gmail.com-EA4335?style=for-the-badge&logo=gmail&logoColor=white" /></a>
 </p>
